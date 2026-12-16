@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>OPD Goshwara — Digital OPD Register &amp; Report Generator</title>
   <meta name="description" content="Offline-first OPD register app for doctors and clinics. Log daily patient visits, generate OPD Goshwara summaries, and export clean PDF and Excel reports." />
+  <link rel="icon" type="image/png" href="https://opd-goshwara.github.io/icon.png" />
   <style>
     :root {
       --bg-canvas: #ffffff;
@@ -71,8 +72,17 @@
     .repo-header .file-label {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 10px;
       color: var(--fg-default);
+    }
+
+    .brand-logo {
+      width: 26px;
+      height: 26px;
+      border-radius: 6px;
+      object-fit: cover;
+      border: 1px solid var(--border-default);
+      display: block;
     }
 
     .repo-header nav a {
@@ -115,10 +125,7 @@
       border-radius: 16px;
       border: 1px solid var(--border-default);
       background: var(--bg-subtle);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 32px;
+      object-fit: cover;
       flex-shrink: 0;
     }
 
@@ -295,13 +302,11 @@
 </head>
 <body>
   <div class="container">
-    <!-- Top README Header -->
+    <!-- Top Header -->
     <div class="repo-header">
       <div class="file-label">
-        <svg aria-hidden="true" height="16" viewBox="0 0 16 16" width="16" fill="currentColor">
-          <path d="M2 1.75C2 .784 2.784 0 3.75 0h6.586c.464 0 .909.184 1.237.513l2.914 2.914c.329.328.513.773.513 1.237v9.586A1.75 1.75 0 0 1 13.25 16h-9.5A1.75 1.75 0 0 1 2 14.25Zm1.75-.25a.25.25 0 0 0-.25.25v12.5c0 .138.112.25.25.25h9.5a.25.25 0 0 0 .25-.25V6h-2.75A1.75 1.75 0 0 1 9 4.25V1.5Zm6.75.062V4.25c0 .138.112.25.25.25h2.688l-.011-.013-2.914-2.914-.013-.011Z"></path>
-        </svg>
-        <span>README.md</span>
+        <img src="https://opd-goshwara.github.io/icon.png" alt="OPD Goshwara Logo" class="brand-logo" />
+        <span>OPD Goshwara</span>
       </div>
       <nav>
         <a href="#features">Features</a>
@@ -314,8 +319,7 @@
     <!-- Main Markdown Content -->
     <main class="markdown-body">
       <div class="hero">
-        <!-- Replace src with your 512x512 app icon path, e.g., ./assets/icon.png -->
-        <div class="app-icon" title="OPD Goshwara">🩺</div>
+        <img src="https://opd-goshwara.github.io/icon.png" alt="OPD Goshwara App Icon" class="app-icon" />
         <div>
           <h1 style="border: none; margin: 0; padding: 0;">OPD Goshwara</h1>
           <p style="margin: 4px 0 0 0; color: var(--fg-muted);">
@@ -328,7 +332,7 @@
 
       <div class="badges">
         <div class="badge"><span>Platform</span><span>Android</span></div>
-        <div class="badge"><span>Storage</span><span>100% Offline Local DB</span></div>
+        <div class="badge"><span>Storage</span><span>Offline Local DB</span></div>
         <div class="badge"><span>Exports</span><span>PDF &amp; Excel (.xlsx)</span></div>
         <div class="badge"><span>Developer</span><span>Mahendra S Choudhary</span></div>
       </div>
